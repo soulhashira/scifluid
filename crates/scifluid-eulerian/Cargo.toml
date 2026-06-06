@@ -1,0 +1,16 @@
+[package]
+name = "scifluid-eulerian"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["parallel"]
+parallel = ["scifluid-core/parallel", "dep:rayon"]
+
+[dependencies]
+scifluid-core = { workspace = true }
+thiserror = { workspace = true }
+rayon = { workspace = true, optional = true }
+
+[dev-dependencies]
+approx = { workspace = true }

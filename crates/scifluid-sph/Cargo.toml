@@ -1,0 +1,20 @@
+[package]
+name = "scifluid-sph"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["parallel"]
+parallel = ["scifluid-core/parallel", "dep:rayon"]
+
+[dependencies]
+scifluid-core = { workspace = true }
+scifluid-kernels = { workspace = true }
+scifluid-spatial = { workspace = true }
+scifluid-integrators = { workspace = true }
+thiserror = { workspace = true }
+rayon = { workspace = true, optional = true }
+
+[dev-dependencies]
+approx = { workspace = true }
+rand = { workspace = true }

@@ -1,0 +1,23 @@
+[simulation]
+solver = "wcsph"
+total_time = 2.0
+frame_interval = 10
+
+[fluid]
+rho_0 = 1000.0
+smoothing_length = 0.01
+speed_of_sound = 20.0
+viscosity_alpha = 0.08
+
+[domain]
+min = [-0.1, -0.01, -0.1]
+max = [0.3, 0.3, 0.1]
+
+[fluid_block]
+min = [0.0, 0.0, 0.0]
+max = [0.05, 0.1, 0.05]
+
+[gravity]
+x = 0.0
+y = -9.81
+z = 0.0

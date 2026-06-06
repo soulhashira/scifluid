@@ -1,0 +1,22 @@
+[package]
+name = "scifluid-bench"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+scifluid-core = { workspace = true }
+scifluid-kernels = { workspace = true }
+scifluid-spatial = { workspace = true }
+scifluid-sph = { workspace = true }
+scifluid-mpm = { workspace = true }
+criterion = { workspace = true }
+rand = { workspace = true }
+
+[lib]
+name = "scifluid_bench"
+path = "src/lib.rs"
+
+[[bench]]
+name = "solvers"
+harness = false

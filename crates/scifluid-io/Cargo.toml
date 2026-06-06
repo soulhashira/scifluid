@@ -1,0 +1,9 @@
+[package]
+name = "scifluid-io"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+scifluid-core = { workspace = true }
+vtkio = { workspace = true }
+thiserror = { workspace = true }

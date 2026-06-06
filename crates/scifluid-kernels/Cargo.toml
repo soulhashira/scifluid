@@ -1,0 +1,10 @@
+[package]
+name = "scifluid-kernels"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+scifluid-core = { workspace = true }
+
+[dev-dependencies]
+approx = { workspace = true }

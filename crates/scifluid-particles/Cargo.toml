@@ -1,0 +1,13 @@
+[package]
+name = "scifluid-particles"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+scifluid-core = { workspace = true }
+rand = { workspace = true, features = ["small_rng"] }
+noise = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+approx = { workspace = true }
